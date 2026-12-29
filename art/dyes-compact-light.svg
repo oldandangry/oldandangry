@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="505" height="42" viewBox="0 0 505 42" role="img" aria-labelledby="name detail">
+<title id="name">Dyes</title>
+<desc id="detail">A graduated bar of thirteen colours.</desc>
+<defs>
+<linearGradient id="bronze" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#835b2f"/><stop offset="0.17" stop-color="#e3b46d"/><stop offset="0.33" stop-color="#f3d996"/><stop offset="0.5" stop-color="#be8640"/><stop offset="0.67" stop-color="#7e5128"/><stop offset="0.83" stop-color="#dbb26e"/><stop offset="1" stop-color="#664021"/></linearGradient>
+</defs>
+<g fill="none" stroke-width=".75" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(252.5 21)">
+<g transform="scale(-1 1)">
+<path d="M66 0L238.5 0" stroke="#776d55" stroke-width="0.86"/>
+<path d="M145 -4L220.5 -4" stroke="#a37036" stroke-width="0.89"/>
+<path d="M120 4L201.5 4" stroke="#a37036" stroke-width="0.89"/>
+<path d="M221.5 0l13 -4 13 4 -13 4Z" fill="url(#bronze)" stroke="#374741" stroke-width="0.7"/>
+<path d="M221.5 0l4 -4 4 4 -4 4Z" fill="#42635b" stroke="#374741" stroke-width="0.7"/>
+<path d="M76 0L104-5L121 0L102 5Z" fill="#42635b" stroke="#374741" stroke-width="1.12"/>
+<g transform="translate(102 0) scale(0.58)">
+<path d="M0-12Q.65-.9 7 0Q.64.85 0 12Q-.64.85-7 0Q-.65-.9 0-12Z" fill="#ffe7a7"/></g>
+<path d="M141.2 0l3.8 -3.8 3.8 3.8 -3.8 3.8Z" fill="#dc5529" stroke="#07191d" stroke-width="1.25"/></g>
+<g transform="scale(1 1)">
+<path d="M66 0L238.5 0" stroke="#776d55" stroke-width="0.86"/>
+<path d="M145 -4L220.5 -4" stroke="#a37036" stroke-width="0.89"/>
+<path d="M120 4L201.5 4" stroke="#a37036" stroke-width="0.89"/>
+<path d="M221.5 0l13 -4 13 4 -13 4Z" fill="url(#bronze)" stroke="#374741" stroke-width="0.7"/>
+<path d="M221.5 0l4 -4 4 4 -4 4Z" fill="#42635b" stroke="#374741" stroke-width="0.7"/>
+<path d="M76 0L104-5L121 0L102 5Z" fill="#42635b" stroke="#374741" stroke-width="1.12"/>
+<g transform="translate(102 0) scale(0.58)">
+<path d="M0-12Q.65-.9 7 0Q.64.85 0 12Q-.64.85-7 0Q-.65-.9 0-12Z" fill="#ffe7a7"/></g>
+<path d="M141.2 0l3.8 -3.8 3.8 3.8 -3.8 3.8Z" fill="#dc5529" stroke="#07191d" stroke-width="1.25"/></g>
+<rect x="-85" y="-4" width="11.8" height="8.4" fill="#403846" stroke="#374741" stroke-width="0.6"/>
+<rect x="-71.8" y="-4" width="11.8" height="8.4" fill="#663042" stroke="#374741" stroke-width="0.6"/>
+<rect x="-58.6" y="-4" width="11.8" height="8.4" fill="#903640" stroke="#374741" stroke-width="0.6"/>
+<rect x="-45.4" y="-4" width="11.8" height="8.4" fill="#bc4832" stroke="#374741" stroke-width="0.6"/>
+<rect x="-32.2" y="-4" width="11.8" height="8.4" fill="#cf6f2e" stroke="#374741" stroke-width="0.6"/>
+<rect x="-19" y="-4" width="11.8" height="8.4" fill="#d69f43" stroke="#374741" stroke-width="0.6"/>
+<rect x="-5.8" y="-4" width="11.8" height="8.4" fill="#e5bd66" stroke="#374741" stroke-width="0.6"/>
+<rect x="7.4" y="-4" width="11.8" height="8.4" fill="#b3ac5b" stroke="#374741" stroke-width="0.6"/>
+<rect x="20.6" y="-4" width="11.8" height="8.4" fill="#529470" stroke="#374741" stroke-width="0.6"/>
+<rect x="33.8" y="-4" width="11.8" height="8.4" fill="#367a75" stroke="#374741" stroke-width="0.6"/>
+<rect x="47" y="-4" width="11.8" height="8.4" fill="#225667" stroke="#374741" stroke-width="0.6"/>
+<rect x="60.2" y="-4" width="11.8" height="8.4" fill="#214352" stroke="#374741" stroke-width="0.6"/>
+<rect x="73.4" y="-4" width="11.8" height="8.4" fill="#2d303c" stroke="#374741" stroke-width="0.6"/></g>
+<g transform="scale(-1 1)"></g>
+<g transform="scale(1 1)"></g>
+</g>
+</svg>
